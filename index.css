@@ -1,4 +1,4 @@
- /* Layout: a device label for a person. Oversized name with a terminal cursor, a spec plate under it,
+/* Layout: a device label for a person. Oversized name with a terminal cursor, a spec plate under it,
        then sections separated by hairline rails. Skills carry a status light (in use / used before / exploring). */
 :root {
     --font-display: "Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
@@ -334,22 +334,27 @@ footer {
     font-size: .74rem;
     color: var(--muted);
 }
- .card .ph,
- .cvgrid .ph {
-     position: relative;
-     padding: 0;
-     overflow: hidden;
-     background: none;
- }
+.card .ph,
+.cvgrid .ph {
+    position: relative;
+    padding: 0;
+    overflow: hidden;
+    background: none;
+}
 
- .card .ph img,
- .cvgrid .ph img {
-     position: absolute;
-     inset: 0;
-     width: 100%;
-     height: 100%;
-     max-width: none;
-     object-fit: cover;
-     object-position: top center;  /* no CV mostra o topo da página */
-     display: block;
- }
+.card .ph img,
+.cvgrid .ph img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: top center;  /* no CV mostra o topo da página */
+    display: block;
+}
+/* ---------- Video centrado ---------- */
+#video .split { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+#video .stack { justify-items: center; }
+.video-box { position: relative; width: 100%; max-width: 56rem; padding: 0; background: #000; }
+.video-box video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; }
