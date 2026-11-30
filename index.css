@@ -333,6 +333,12 @@ footer {
     font-family: var(--font-mono);
     font-size: .74rem;
     color: var(--muted);
+
+}
+footer a{
+    color: var(--muted);
+    text-decoration: underline;
+
 }
 .card .ph,
 .cvgrid .ph {
