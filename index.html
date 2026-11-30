@@ -307,10 +307,10 @@
 
 <script>
   (function () {
-    var KEY = "xc-lang";
-    var nodes = Array.prototype.slice.call(document.querySelectorAll("[data-en]"));
+    const KEY = "xc-lang";
+    const nodes = Array.prototype.slice.call(document.querySelectorAll("[data-en]"));
     nodes.forEach(function (n) { n.setAttribute("data-pt", n.innerHTML); });
-    var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-lang]"));
+    const buttons = Array.prototype.slice.call(document.querySelectorAll("[data-lang]"));
 
     /* Se a foto não carregar, fica o placeholder por baixo. */
     Array.prototype.forEach.call(document.querySelectorAll(".portrait img"), function (img) {
@@ -334,7 +334,7 @@
       b.addEventListener("click", function () { apply(b.getAttribute("data-lang")); });
     });
 
-    var saved = "pt";
+    let saved = "pt";
     try { saved = localStorage.getItem(KEY) || "pt"; } catch (e) {}
     if (saved === "en") apply("en");
   })();
